@@ -1,4 +1,10 @@
 gity init
-git status optional
+git status (optional)
 git add -A / git add. / git add index.html style.css
 git commit -m "messsage"
+git config --list
+git config --global user.name jestin
+git config --global user.email jestinjoseph000@gmail.com
+git remote add jestin https://github.com/jestinjoseph000-netizen/portfolio.git
+git push jestin master
+git clone https://github.com/jestinjoseph000-netizen/portfolio.git
